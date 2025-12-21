@@ -1,0 +1,125 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.4;
+
+
+  background: #f6f7fb;
+  padding: 24px;
+
+}
+
+#passwordForm {
+  max-width: 520px;
+  margin: 24px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  background: white;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 16px;
+  font-size: 1.6rem;
+}
+
+.passwordLength {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+#pl {
+  width: 90px; /* ajusta a gusto */
+  padding: 6px 8px;
+}
+
+fieldset {
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 12px;
+  padding: 14px;
+  margin: 0 0 16px;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: 600;
+}
+
+.charOptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.option:hover {
+  border-color: rgba(0,0,0,0.25);
+}
+
+input:focus, button:focus {
+  outline: 2px solid rgba(0,0,0,0.35);
+  outline-offset: 2px;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #2563eb;
+  color: white;
+}
+button[type="submit"]:hover {
+  filter: brightness(0.95);
+}
+
+.passwordOutputContainer {
+  margin-top: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+#passwordOutput {
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: rgba(0,0,0,0.03);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  word-break: break-all;
+}
+
+#copyBtn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: white;
+  cursor: pointer;
+}
+#copyBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
