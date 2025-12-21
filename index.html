@@ -3,11 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Random Password Generator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     
+
+    <h1>Random password generator</h1>
+
+    <form id="passwordForm">
+
+        <div class="passwordLength"><label for="pl">Password length</label>
+        <input type="number" min="4" max="20" step="1" value="10" required  name="passwordLength" id="pl">
+        </div>
+
+        <fieldset>
+            
+            <legend>Choose the types of characters you want to include</legend>
+
+            <div class="charOptions">
+                <label class="option">
+                    <input type="checkbox" id="lowercase" name="includeLowercase">
+                    Lowercase
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="uppercase" name="includeUppercase">
+                    Uppercase
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="numbers" name="includeNumbers">
+                    Numbers
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="symbols" name="includeSymbols">
+                    Symbols
+                </label>
+
+            </div>
+
+        </fieldset>
+
+
+        <div>
+            <button type="submit">Generate</button>
+        </div>
+
+        <div class="passwordOutputContainer">
+            <output id="passwordOutput">Generated password will appear here...</output>
+            <button type="button" id="copyBtn" disabled>Copy to clipboard</button>
+        </div>
+
+    </form>
+
     <script src="main.js"></script>
 </body>
 </html>
